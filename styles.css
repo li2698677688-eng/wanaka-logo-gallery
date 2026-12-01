@@ -7,9 +7,9 @@
 }
 
 :root {
-  color-scheme: light;
-  color: #231e2d;
-  background: #eae7f1;
+  color-scheme: dark;
+  color: #f4f3f5;
+  background: #0b0b0c;
   font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
 }
 
@@ -57,7 +57,7 @@ h1 {
 .masthead p {
   margin: 0;
   font-size: .875rem;
-  color: #575061;
+  color: #a8a6ae;
 }
 
 .works {
