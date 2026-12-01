@@ -1,0 +1,78 @@
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("assets/barlow-condensed-500.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  color: #231e2d;
+  background: #eae7f1;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+::selection { color: white; background: #5630a5; }
+
+body { margin: 0; }
+
+.exhibition {
+  width: min(100% - 2 * clamp(20px, 5vw, 80px), 1440px);
+  margin-inline: auto;
+  padding-block: clamp(28px, 4vw, 64px);
+}
+
+.masthead {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px 24px;
+  margin-bottom: clamp(16px, 2.2vw, 34px);
+}
+
+h1 {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px clamp(10px, 1.5vw, 22px);
+  font-weight: 500;
+}
+
+.wordmark {
+  font: 500 clamp(2.6rem, 5.5vw, 5rem) / .9 "Barlow Condensed", "Arial Narrow", sans-serif;
+  letter-spacing: -.025em;
+  text-transform: uppercase;
+}
+
+.heading-detail {
+  font-size: clamp(1.25rem, 2.6vw, 2.6rem);
+  line-height: 1;
+  letter-spacing: -.025em;
+  white-space: nowrap;
+}
+
+.masthead p {
+  margin: 0;
+  font-size: .875rem;
+  color: #575061;
+}
+
+.works {
+  display: grid;
+  gap: clamp(12px, 2vw, 28px);
+}
+
+.works img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #141414;
+}
+
+@media (max-width: 420px) {
+  .masthead { column-gap: 12px; }
+}
